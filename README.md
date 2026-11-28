@@ -620,7 +620,6 @@ Every badge links to the official docs; each group lists plain-text keywords for
 |---|---|---|
 | [`lineage`](https://github.com/MAKaminski/lineage) | `git log --graph` for research papers: paste an arXiv link, see the idea branches that merged into it. [Live](https://lineage-graph.vercel.app). | No AI model on the request path; $0/day at expected traffic |
 | [`Reclaimed`](https://github.com/MAKaminski/Reclaimed) | Georgia unclaimed property recovery where the compliance layer is the product. Pre-launch. | 366 unit and compliance tests; 9 CI compliance gates |
-| [`cadence`](https://github.com/MAKaminski/cadence) | LinkedIn posts in your own voice: Claude-written drafts checked against your own facts. | 88.9% projected margin after model cost; $5/month model cap per user |
 | [`alpha-kite-max`](https://github.com/MAKaminski/alpha-kite-max) | Long-volatility QQQ strategy on a deterministic feed-to-fill chain. Paper trading first. | 170+ tests in about 1 s |
 
 _Figures are as each repo's README states them on 2026-11-28 (static). More, plus experiments: [distribution-hub-phi.vercel.app](https://distribution-hub-phi.vercel.app)._
